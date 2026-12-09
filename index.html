@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>イツメモ｜「最後にやった日」をかんたん記録するアプリ</title>
+<meta name="description" content="イツメモは、エアコンのフィルター掃除やコンタクトの交換など「あれ、最後いつやった？」をなくす記録アプリです。やったら1タップで記録、経過日数を大きく表示。無料で5項目まで、Proは買い切り¥300。iPhone・iPad対応。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="イツメモ｜「最後にやった日」をかんたん記録するアプリ">
+<meta property="og:description" content="「あれ、最後いつやった？」をなくす。やったら1タップで記録、経過日数を大きく表示。無料で5項目まで、Proは買い切り¥300。">
+<meta property="og:image" content="assets/og-image.png">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "イツメモ",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "iOS 15.0+",
+  "inLanguage": "ja",
+  "author": { "@type": "Organization", "name": "REKI KATO" },
+  "description": "掃除・交換・美容室・車のメンテナンスなど、毎日ではない生活の用事を「最後にやった日」だけで管理するアプリ。やったら1タップで記録、経過日数を大きく表示。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY",
+    "description": "無料で5項目まで。イツメモ Proは買い切り¥300で登録数無制限。"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "イツメモは無料で使えますか？",
+      "acceptedAnswer": { "@type": "Answer", "text": "はい、無料で5項目まで使えます。イツメモ Proは買い切り¥300で、登録数が無制限になります。月額料金や広告はありません。" }
+    },
+    {
+      "@type": "Question",
+      "name": "記録はどこに保存されますか？",
+      "acceptedAnswer": { "@type": "Answer", "text": "記録は端末内に保存され、ログインは不要です。デベロッパはこのアプリからデータを収集しません。" }
+    },
+    {
+      "@type": "Question",
+      "name": "最後にやった日が分からなくても使えますか？",
+      "acceptedAnswer": { "@type": "Answer", "text": "はい、「記録なし」で開始できます。次にやった日から記録が始まります。" }
+    },
+    {
+      "@type": "Question",
+      "name": "期限が近づいたら教えてくれますか？",
+      "acceptedAnswer": { "@type": "Answer", "text": "はい、期限日のローカル通知があります。目安の日数に応じて、経過日数が緑・黄・赤で自動判定されます。" }
+    },
+    {
+      "@type": "Question",
+      "name": "家族で分けて管理できますか？",
+      "acceptedAnswer": { "@type": "Answer", "text": "はい、テンプレート横の家族アイコンから家族別の項目を追加できます。家族名は自由に入力でき、記録・履歴・通知をそれぞれ管理できます。" }
+    },
+    {
+      "@type": "Question",
+      "name": "対応機種を教えてください。",
+      "acceptedAnswer": { "@type": "Answer", "text": "iPhone・iPadで、iOS 15.0以降が必要です。日本語のみのアプリです。" }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="./">
+      <img src="assets/logo.svg" alt="イツメモのロゴ" width="36" height="36">
+      イツメモ
+    </a>
+    <a class="header-cta" href="https://apps.apple.com/jp/app/id6829156247">App Storeで入手</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ヒーロー：答えを先頭に -->
+  <section class="hero">
+    <div class="container">
+      <h1>「あれ、最後いつやった？」をなくす。<br>最後にやった日を、かんたん記録。</h1>
+      <p class="lead">イツメモは、エアコンのフィルター掃除、コンタクトの交換、シーツの洗濯など、毎日ではない生活の用事を「最後にやった日」だけで管理するアプリです。</p>
+      <a class="store-btn" href="https://apps.apple.com/jp/app/id6829156247">
+        <small>Download on the</small>
+        App Store
+      </a>
+      <p class="note">無料で5項目まで · iPhone・iPad対応 · ログイン不要</p>
+
+      <div class="app-mock" aria-label="アプリの画面イメージ">
+        <div class="mock-card">
+          <span class="mock-icon" aria-hidden="true">🧺</span>
+          <div class="mock-body">
+            <div class="mock-name">シーツの洗濯</div>
+            <div class="mock-guide">目安 20日</div>
+          </div>
+          <div class="mock-days warn">16<small> 日前</small></div>
+          <span class="mock-done">今日やった</span>
+        </div>
+        <div class="mock-card">
+          <span class="mock-icon" aria-hidden="true">🛋️</span>
+          <div class="mock-body">
+            <div class="mock-name">ソファの掃除</div>
+            <div class="mock-guide">目安 25日</div>
+          </div>
+          <div class="mock-days ok">6<small> 日前</small></div>
+          <span class="mock-done">今日やった</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使い方 -->
+  <section id="howto">
+    <div class="container">
+      <h2>使い方は3ステップ</h2>
+      <p class="section-lead">むずかしい設定はいりません。1分で始められます。</p>
+      <ol class="steps">
+        <li>
+          <h3>項目を作る</h3>
+          <p>生活テンプレートから選ぶか、「自分で作る」で好きな用事と目安の日数を登録します。最後の日がわからなくても「記録なし」で開始できます。</p>
+        </li>
+        <li>
+          <h3>やった日を記録する</h3>
+          <p>やったら「今日やった」を1タップ。それだけで記録は完了です。</p>
+        </li>
+        <li>
+          <h3>経過日数が見える</h3>
+          <p>最後にやった日から何日たったかが大きく表示されます。目安に応じて緑・黄・赤で自動判定されるので、やるべき時がひと目で分かります。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- できること -->
+  <section id="features" class="alt">
+    <div class="container">
+      <h2>イツメモでできること</h2>
+      <p class="section-lead">「最後にやった日」だけにしぼった、シンプルな記録アプリです。</p>
+      <ul class="features">
+        <li>
+          <h3>👆 やったら1タップで記録</h3>
+          <p>「今日やった」をタップするだけ。日付の入力は不要です。</p>
+        </li>
+        <li>
+          <h3>🔢 経過日数を大きく表示</h3>
+          <p>最後にやった日から何日たったかが、一覧で大きく見えます。</p>
+        </li>
+        <li>
+          <h3>🟢🟡🔴 目安で色が変わる</h3>
+          <p>目安の日数に応じて、緑・黄・赤で自動判定。やるべき時がひと目で分かります。</p>
+        </li>
+        <li>
+          <h3>📋 豊富な生活テンプレート</h3>
+          <p>掃除・交換・美容室・車のメンテナンスなど、よくある用事がテンプレートになっています。</p>
+        </li>
+        <li>
+          <h3>✏️ 「自分で作る」で自由に登録</h3>
+          <p>好きな用事と目安の日数を、自分で決めて登録できます。登録後に目安の日数を変更することもできます。</p>
+        </li>
+        <li>
+          <h3>🔔 期限日のローカル通知</h3>
+          <p>目安の日数が近づいたら、期限日の通知でお知らせします。</p>
+        </li>
+        <li>
+          <h3>👨‍👩‍👧 家族別に管理できる</h3>
+          <p>家族別の項目を追加でき、家族名は自由に入力できます。記録・履歴・通知をそれぞれ管理できます。</p>
+        </li>
+        <li>
+          <h3>🔒 ログイン不要・記録は端末内保存</h3>
+          <p>アカウント登録はいりません。データの収集もありません。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 料金 -->
+  <section id="price">
+    <div class="container">
+      <h2>料金</h2>
+      <p class="section-lead">月額料金や広告はありません。</p>
+      <div class="price-table">
+        <div class="price-card">
+          <h3>無料版</h3>
+          <p class="price">¥0</p>
+          <ul>
+            <li>5項目まで登録できる</li>
+            <li>すべての基本機能が使える</li>
+          </ul>
+        </div>
+        <div class="price-card pro">
+          <h3>イツメモ Pro</h3>
+          <p class="price">¥300 <small>買い切り</small></p>
+          <ul>
+            <li>登録数が無制限になる</li>
+            <li>一度だけの支払い</li>
+            <li>月額料金なし</li>
+          </ul>
+        </div>
+      </div>
+      <p class="price-note">Proはアプリ内購入です。App Storeで購入できます。</p>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section id="faq" class="alt">
+    <div class="container">
+      <h2>よくある質問</h2>
+      <div class="faq">
+        <details>
+          <summary>イツメモは無料で使えますか？</summary>
+          <p>はい、無料で5項目まで使えます。イツメモ Proは買い切り¥300で、登録数が無制限になります。月額料金や広告はありません。</p>
+        </details>
+        <details>
+          <summary>記録はどこに保存されますか？</summary>
+          <p>記録は端末内に保存され、ログインは不要です。デベロッパはこのアプリからデータを収集しません。</p>
+        </details>
+        <details>
+          <summary>最後にやった日が分からなくても使えますか？</summary>
+          <p>はい、「記録なし」で開始できます。次にやった日から記録が始まります。</p>
+        </details>
+        <details>
+          <summary>期限が近づいたら教えてくれますか？</summary>
+          <p>はい、期限日のローカル通知があります。目安の日数に応じて、経過日数が緑・黄・赤で自動判定されます。</p>
+        </details>
+        <details>
+          <summary>家族で分けて管理できますか？</summary>
+          <p>はい、テンプレート横の家族アイコンから家族別の項目を追加できます。家族名は自由に入力でき、記録・履歴・通知をそれぞれ管理できます。</p>
+        </details>
+        <details>
+          <summary>対応機種を教えてください。</summary>
+          <p>iPhone・iPadで、iOS 15.0以降が必要です。日本語のみのアプリです。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ダウンロードCTA -->
+  <section class="cta">
+    <div class="container">
+      <h2>まずは無料で始めてみてください</h2>
+      <p class="note">5項目まで無料。気に入ったらPro（買い切り¥300）で無制限に。</p>
+      <a class="store-btn" href="https://apps.apple.com/jp/app/id6829156247">
+        <small>Download on the</small>
+        App Store
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav aria-label="フッター">
+      <a href="https://apps.apple.com/jp/app/id6829156247">App Storeでダウンロード</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+    </nav>
+    <p>イツメモ — 「最後にやった日」を、かんたん記録</p>
+    <p>運営：オカピ研究所</p>
+    <p>© 2026 Reki Kato</p>
+  </div>
+</footer>
+
+</body>
+</html>
