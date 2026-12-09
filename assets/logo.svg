@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="イツメモのロゴ">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#66bb6a"/>
+      <stop offset="1" stop-color="#2e7d32"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="496" height="496" rx="112" fill="url(#g)"/>
+  <!-- カレンダー -->
+  <rect x="108" y="128" width="296" height="268" rx="36" fill="#ffffff"/>
+  <rect x="108" y="128" width="296" height="76" rx="36" fill="#1b5e20"/>
+  <rect x="108" y="168" width="296" height="36" fill="#1b5e20"/>
+  <rect x="168" y="92" width="28" height="72" rx="14" fill="#e8f5e9"/>
+  <rect x="316" y="92" width="28" height="72" rx="14" fill="#e8f5e9"/>
+  <!-- チェック -->
+  <path d="M172 292 L228 348 L348 224" fill="none" stroke="#2e7d32" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
