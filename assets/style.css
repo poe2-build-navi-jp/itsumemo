@@ -663,7 +663,7 @@ button { font: inherit; color: inherit; }
 .cmp { width: 100%; border-collapse: collapse; font-size: 14px; }
 .cmp th, .cmp td { padding: 11px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid #efebe0; line-height: 1.65; }
 .cmp thead th { background: var(--paper-2); font-size: 13px; color: var(--ink-2); font-weight: 700; }
-.cmp tbody th { color: var(--ink); font-weight: 800; width: 9em; }
+.cmp tbody th { color: var(--ink); font-weight: 800; width: 10.5em; }
 .cmp tbody th span { display: inline-block; }
 .cmp td { color: var(--ink-2); }
 .cmp td.num { font-family: var(--num); font-weight: 700; color: var(--ink); white-space: nowrap; }
