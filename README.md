@@ -12,6 +12,8 @@ HTML・CSS・JavaScriptを手で書いた静的サイトです。フレームワ
 | --- | --- |
 | `index.html` | トップページ（さわれるホーム画面の再現、色のスライダー、機能、料金、プライバシー、よくある質問） |
 | `guide.html` | 使い方ガイド |
+| `meyasu.html` | 用事別・目安の日数一覧（シーツ・歯ブラシ・美容室・洗濯槽などの頻度と、出典） |
+| `kiji/` | 読みもの（記事）。`kiji/index.html` が一覧。歯ブラシの交換時期・洗濯槽の掃除頻度・シーツ交換の頻度 |
 | `support.html` | よくある質問・お問い合わせ |
 | `privacy.html` | プライバシーポリシー |
 | `404.html` | 見つからないページ |
@@ -20,6 +22,7 @@ HTML・CSS・JavaScriptを手で書いた静的サイトです。フレームワ
 | `assets/icon.svg` / `favicon.svg` | アプリアイコン（SVG） |
 | `og.png` / `apple-touch-icon.png` | SNS共有用の画像とホーム画面用アイコン。`tools/` から書き出し |
 | `_headers` | Cloudflare Pages 用のヘッダー設定 |
+| `docs/kiji-daicho.md` | 記事台帳（記事ごとのメインキーワード・想定読者・ファイル名）。サイトには載せなくてよいファイル |
 
 ## 手元で見る
 
