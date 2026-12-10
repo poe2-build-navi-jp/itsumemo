@@ -1,2 +1,43 @@
 # itsumemo
 イツメモ（「最後にやった日」を記録するiPhoneアプリ）の公式ウェブサイト
+
+App Store: https://apps.apple.com/jp/app/%E3%82%A4%E3%83%84%E3%83%A1%E3%83%A2/id6829156247
+
+## 中身
+
+HTML・CSS・JavaScriptを手で書いた静的サイトです。フレームワークや外部ライブラリ、外部フォント、アクセス解析は使っていません。
+アプリのアイコンや画面は、画像ではなくSVGとHTML/CSSで描いています。
+
+| ファイル | 内容 |
+| --- | --- |
+| `index.html` | トップページ（さわれるホーム画面の再現、色のスライダー、機能、料金、プライバシー、よくある質問） |
+| `guide.html` | 使い方ガイド |
+| `support.html` | よくある質問・お問い合わせ |
+| `privacy.html` | プライバシーポリシー |
+| `404.html` | 見つからないページ |
+| `assets/style.css` | 全ページ共通のスタイル |
+| `assets/main.js` | ホーム画面の再現、スライダー、スマホ下部のボタン、目次 |
+| `assets/icon.svg` / `favicon.svg` | アプリアイコン（SVG） |
+| `og.png` / `apple-touch-icon.png` | SNS共有用の画像とホーム画面用アイコン。`tools/` から書き出し |
+| `_headers` | Cloudflare Pages 用のヘッダー設定 |
+
+## 手元で見る
+
+```sh
+python3 -m http.server 8000
+# http://localhost:8000/ を開く
+```
+
+## 画像を作り直す
+
+`og.png` と `apple-touch-icon.png` は `tools/og.html` と `assets/icon.svg` から書き出しています。
+
+```sh
+node tools/build-images.cjs   # Playwright（Chromium）が必要
+```
+
+## 公開するとき
+
+公開URLは https://itsumemo.pages.dev/ の想定です（Cloudflare Pages のプロジェクト名 `itsumemo`）。各ページの `canonical`・`og:url`・`og:image`、`sitemap.xml`、`robots.txt` の `Sitemap:` 行はこのURLで書いています。別のURLで公開するときは、この4か所の `itsumemo.pages.dev` を置き換えてください。
+
+ページ間のリンクは相対パスです（`404.html` のトップへのリンクだけは `/` です）。

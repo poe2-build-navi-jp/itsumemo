@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>使い方ガイド｜イツメモ</title>
+<meta name="description" content="イツメモの使い方。項目の追加、最後にやった日の入れ方、「今日やった」での記録、自分で作る、家族ごとの管理、目安の変更、通知、Proの購入と復元まで順番に説明します。">
+<meta name="apple-itunes-app" content="app-id=6829156247">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="イツメモ">
+<meta property="og:title" content="使い方ガイド｜イツメモ">
+<meta property="og:description" content="項目の追加から家族ごとの管理、通知、Proの購入と復元まで。イツメモの使い方をまとめました。">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://itsumemo.pages.dev/guide.html">
+<meta property="og:url" content="https://itsumemo.pages.dev/guide.html">
+<meta property="og:image" content="https://itsumemo.pages.dev/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#fbf8ef">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/main.js"></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-bed" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8M3 15h18M6 9V7.6A1.6 1.6 0 0 1 7.6 6h3.3a1.6 1.6 0 0 1 1.6 1.6V9"/></symbol>
+    <symbol id="i-brush" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="9.5" y="2.5" width="5" height="8" rx="2"/><path d="M12 10.5V21.5M14.5 4.5h3M14.5 6.5h3M14.5 8.5h3"/></symbol>
+  </defs>
+</svg>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./"><img src="assets/icon.svg" alt="" width="34" height="34">イツメモ</a>
+    <nav class="nav" aria-label="サイト内">
+      <a href="guide.html" aria-current="page">使い方</a>
+      <a href="support.html">よくある質問</a>
+      <a class="nav-dl" href="https://apps.apple.com/jp/app/%E3%82%A4%E3%83%84%E3%83%A1%E3%83%A2/id6829156247">ダウンロード</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap page-head">
+    <p class="crumb"><a href="./">トップ</a> ／ 使い方</p>
+    <h1>使い方ガイド</h1>
+    <p>はじめての登録から、家族ごとの管理、通知、Proの購入と復元まで。上から順に読めば、ひととおり使えるようになります。</p>
+  </div>
+
+  <div class="wrap doc-layout">
+    <nav class="toc" aria-label="このページの目次">
+      <b>もくじ</b>
+      <ol>
+        <li><a href="#home">ホーム画面の見かた</a></li>
+        <li><a href="#add">項目を追加する</a></li>
+        <li><a href="#date">最後にやった日を入れる</a></li>
+        <li><a href="#done">やったら「今日やった」</a></li>
+        <li><a href="#custom">自分で作る</a></li>
+        <li><a href="#family">家族ごとに分ける</a></li>
+        <li><a href="#interval">目安の日数を変える</a></li>
+        <li><a href="#notify">通知</a></li>
+        <li><a href="#history">履歴を見る</a></li>
+        <li><a href="#pro">Proと購入の復元</a></li>
+        <li><a href="#data">記録の保存先</a></li>
+        <li><a href="#ideas">登録すると便利な用事</a></li>
+      </ol>
+    </nav>
+
+    <article class="doc">
+
+      <section id="home">
+        <h2><span class="no">01</span>ホーム画面の見かた</h2>
+        <p>アプリを開くと、登録した用事がカードで並びます。1枚のカードに、知りたいことが全部のっています。</p>
+        <div class="anatomy">
+          <div class="ph-card is-green" aria-hidden="true">
+            <span class="ph-ico" style="color:#3c78c3"><svg><use href="#i-bed"/></svg></span>
+            <span class="ph-main"><b>シーツ交換 <span class="pin-i">1</span></b><small>目安14日 <span class="pin-i">2</span></small></span>
+            <span class="ph-days"><span class="pin-i">3</span><em>9</em>日前</span>
+            <span class="ph-done">今日やった <span class="pin-i">4</span></span>
+          </div>
+          <ol>
+            <li><span><b>用事の名前</b></span></li>
+            <li><span><b>目安の日数</b>　この日数ごとにやるのがちょうどいい、という間隔です。</span></li>
+            <li><span><b>最後にやってから何日たったか</b>　いちばん大きく表示されます。</span></li>
+            <li><span><b>今日やったボタン</b>　押すと、今日やったとして記録されます。</span></li>
+          </ol>
+        </div>
+        <p>カードの色は、目安の日数とくらべた今の状態です。<b>緑</b>はまだ余裕あり、<b>黄</b>はそろそろ、<b>赤</b>は目安を過ぎています。色を見て、黄や赤のものから片づけていけばOKです。</p>
+        <p>画面下の<span class="ui">ホーム</span><span class="ui">履歴</span><span class="ui">設定</span>で画面を切り替えます。</p>
+      </section>
+
+      <section id="add">
+        <h2><span class="no">02</span>項目を追加する</h2>
+        <ol class="howto">
+          <li>ホーム画面の右上にある<span class="ui">＋</span>をタップします。</li>
+          <li>「何を記録しますか？」の画面で、記録したい用事をえらびます。上の検索欄にキーワードを入れたり、<span class="ui">身だしなみ</span><span class="ui">洗濯・寝具</span><span class="ui">掃除</span>などのカテゴリで絞りこんだりできます。</li>
+          <li>えらんだら、最後にやった日を選んで登録します（くわしくは次の項目で）。</li>
+        </ol>
+        <p>テンプレートには、目安の日数が最初から入っています。たとえば「歯ブラシ交換」は90日、「シーツ交換」は14日、「洗濯槽掃除」は30日です。</p>
+        <p class="tip"><b>無料版は5項目まで</b>登録できます。それ以上登録したいときは、<a href="#pro">イツメモ Pro</a>で無制限になります。</p>
+      </section>
+
+      <section id="date">
+        <h2><span class="no">03</span>最後にやった日を入れる</h2>
+        <p>前回その用事をやった日をえらびます。正確な日付でなくてもかまいません。カレンダーアプリの予定や、スマホの写真の日付を見ると、意外と思い出せることがあります。</p>
+        <h3>思い出せないときは「記録なし」</h3>
+        <p>最後の日がまったくわからなくても、「記録なし」のまま始められます。次にその用事をやったときに<span class="ui">今日やった</span>を押せば、その日から数えはじめます。</p>
+        <p class="tip"><b>迷ったら「記録なし」で。</b>まず登録しておくことのほうが大事です。</p>
+      </section>
+
+      <section id="done">
+        <h2><span class="no">04</span>やったら「今日やった」</h2>
+        <p>用事を済ませたら、ホーム画面のカードにある<span class="ui">今日やった</span>をタップします。経過日数が0日に戻り、また今日から数えはじめます。</p>
+        <p>アプリでやることは、基本的にこれだけです。シーツを替えたら、そのままアプリを開いて1タップ。習慣にしてしまえば、数秒で終わります。</p>
+      </section>
+
+      <section id="custom">
+        <h2><span class="no">05</span>自分で作る</h2>
+        <p>テンプレートにない用事は、項目を追加するときに<span class="ui">自分で作る</span>をえらぶと、好きな名前と目安の日数で登録できます。</p>
+        <ol class="howto">
+          <li>用事の名前を入れます（例：エアコンのフィルター掃除）。</li>
+          <li>目安の日数を決めます（例：30日）。</li>
+          <li>必要なら家族名を付けます。付けなくてもかまいません。</li>
+        </ol>
+        <p>何を登録したらいいか迷ったら、ページの最後の<a href="#ideas">「登録すると便利な用事」</a>も参考にしてください。</p>
+      </section>
+
+      <section id="family">
+        <h2><span class="no">06</span>家族ごとに分ける</h2>
+        <p>同じ「歯ブラシ交換」でも、替えた日は家族それぞれちがいます。イツメモでは、家族ごとに別の項目として記録できます。</p>
+        <ol class="howto">
+          <li>項目を追加する画面で、テンプレートの横にある家族アイコンをタップします。</li>
+          <li>家族名を入力します。名前は自由です（例：ママ、ゆい、こむぎ）。</li>
+        </ol>
+        <p>家族別の項目は、記録・履歴・通知がそれぞれ別に管理されます。<span class="ui">自分で作る</span>で登録する項目にも、任意で家族名を付けられます。</p>
+      </section>
+
+      <section id="interval">
+        <h2><span class="no">07</span>目安の日数を変える</h2>
+        <p>目安の日数は、登録したあとでも変更できます。テンプレートの日数はあくまで一般的な目安なので、使っているうちに「うちは10日くらいがちょうどいい」と感じたら、自分の暮らしに合わせて変えてください。</p>
+        <p>カードの色や期限日は、この目安の日数をもとに決まります。</p>
+      </section>
+
+      <section id="notify">
+        <h2><span class="no">08</span>通知</h2>
+        <p>目安の日数がたった日（期限日）に、iPhoneのローカル通知でお知らせします。通知の許可を求める画面が出たら<span class="ui">許可</span>をえらぶと、お知らせが届くようになります。</p>
+        <h3>通知が届かないとき</h3>
+        <ul class="dots">
+          <li>iPhoneの「設定」→「通知」→「イツメモ」で、通知が許可されているか確認してください。</li>
+          <li>集中モード（おやすみモードなど）がオンになっていると、通知が表示されないことがあります。</li>
+        </ul>
+      </section>
+
+      <section id="history">
+        <h2><span class="no">09</span>履歴を見る</h2>
+        <p>画面下の<span class="ui">履歴</span>タブで、これまでの記録を確認できます。「前回は何日あいたか」をふり返るときにも使えます。</p>
+      </section>
+
+      <section id="pro">
+        <h2><span class="no">10</span>Proと購入の復元</h2>
+        <p>無料版で登録できるのは5項目までです。<b>イツメモ Pro</b>を購入すると、登録できる数が無制限になります。</p>
+        <ul class="dots">
+          <li>価格は300円。一度だけの買い切りで、月額料金はかかりません（価格はApp Storeの表示が優先されます）。</li>
+          <li>支払いはApp Storeを通して行われます。クレジットカードなどの決済情報は、開発者には届きません。</li>
+        </ul>
+        <h3>機種変更・再インストールしたとき</h3>
+        <p>購入時と同じApple Accountでサインインした状態で、<span class="ui">設定</span>画面の<span class="ui">購入を復元</span>をタップしてください。もう一度お金を払う必要はありません。</p>
+      </section>
+
+      <section id="data">
+        <h2><span class="no">11</span>記録の保存先</h2>
+        <p>登録した項目、やった日、履歴は、すべてお使いの端末の中に保存されます。開発者のサーバーには送られません。ログインも不要です。</p>
+        <p class="warn">アプリ独自のクラウド同期はありません。アプリを削除すると、端末内の記録が失われる場合があります。iPhoneのバックアップの扱いは、iOSやAppleの設定によります。</p>
+        <p>いらなくなった項目は、アプリの中から削除できます。</p>
+      </section>
+
+      <section id="ideas">
+        <h2><span class="no">12</span>登録すると便利な用事</h2>
+        <p>「毎日ではないけれど、定期的にやりたいこと」なら何でも登録できます。目安の日数はあくまで例です。ご家庭のペースに合わせて決めてください。<b>（テンプレート）</b>と書いたものは、アプリに最初から入っています。</p>
+
+        <h3>寝室・洗濯</h3>
+        <table class="examples">
+          <thead><tr><th>用事</th><th>目安の例</th></tr></thead>
+          <tbody>
+            <tr><td>シーツ交換（テンプレート）</td><td>14日</td></tr>
+            <tr><td>枕カバー交換（テンプレート）</td><td>7日</td></tr>
+            <tr><td>布団を干す（テンプレート）</td><td>14日</td></tr>
+            <tr><td>カーテンを洗う（テンプレート）</td><td>180日</td></tr>
+            <tr><td>洗濯槽掃除（テンプレート）</td><td>30日</td></tr>
+          </tbody>
+        </table>
+
+        <h3>身だしなみ</h3>
+        <table class="examples">
+          <thead><tr><th>用事</th><th>目安の例</th></tr></thead>
+          <tbody>
+            <tr><td>歯ブラシ交換（テンプレート）</td><td>90日</td></tr>
+            <tr><td>美容室（テンプレート）</td><td>45日</td></tr>
+            <tr><td>爪切り（テンプレート）</td><td>14日</td></tr>
+            <tr><td>カミソリ刃交換（テンプレート）</td><td>14日</td></tr>
+            <tr><td>コンタクトレンズのケース交換</td><td>30日</td></tr>
+          </tbody>
+        </table>
+
+        <h3>キッチン・家まわり</h3>
+        <table class="examples">
+          <thead><tr><th>用事</th><th>目安の例</th></tr></thead>
+          <tbody>
+            <tr><td>エアコンのフィルター掃除</td><td>30日</td></tr>
+            <tr><td>換気扇のフィルター交換</td><td>90日</td></tr>
+            <tr><td>浄水器のカートリッジ交換</td><td>90日</td></tr>
+            <tr><td>排水口の掃除</td><td>7日</td></tr>
+            <tr><td>火災警報器のボタンを押して点検</td><td>180日</td></tr>
+          </tbody>
+        </table>
+
+        <h3>車・そのほか</h3>
+        <table class="examples">
+          <thead><tr><th>用事</th><th>目安の例</th></tr></thead>
+          <tbody>
+            <tr><td>車のオイル交換</td><td>180日</td></tr>
+            <tr><td>タイヤの空気圧チェック</td><td>30日</td></tr>
+            <tr><td>ペットのトリミング</td><td>45日</td></tr>
+            <tr><td>観葉植物の植え替え</td><td>365日</td></tr>
+            <tr><td>実家に電話</td><td>14日</td></tr>
+          </tbody>
+        </table>
+        <p class="small" style="font-size:13px;color:var(--muted)">家電や車の交換時期は、それぞれの取扱説明書やメーカーの案内もあわせてご確認ください。</p>
+      </section>
+
+      <section>
+        <h2>わからないことがあれば</h2>
+        <p><a href="support.html">よくある質問</a>にまとめています。解決しないときは、<a href="support.html#contact">お問い合わせ</a>からご連絡ください。</p>
+        <p style="margin-top:24px">
+          <a class="btn btn-store" href="https://apps.apple.com/jp/app/%E3%82%A4%E3%83%84%E3%83%A1%E3%83%A2/id6829156247">
+            <img class="store-mark" src="assets/icon.svg" alt="" width="34" height="34">
+            <span class="store-text"><small>App Storeで</small><b>無料ダウンロード</b></span>
+          </a>
+        </p>
+      </section>
+
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand"><img src="assets/icon.svg" alt="" width="40" height="40"><div>イツメモ<small>「最後にやった日」を記録するiPhoneアプリ</small></div></div>
+      <ul class="footer-nav">
+        <li><a href="guide.html">使い方</a></li>
+        <li><a href="support.html">よくある質問</a></li>
+        <li><a href="support.html#contact">お問い合わせ</a></li>
+        <li><a href="privacy.html">プライバシーポリシー</a></li>
+        <li><a href="https://apps.apple.com/jp/app/%E3%82%A4%E3%83%84%E3%83%A1%E3%83%A2/id6829156247">App Store</a></li>
+      </ul>
+    </div>
+    <p class="copyright">サイト運営：オカピ研究所　／　アプリ開発：Reki Kato<br>© 2026 Reki Kato</p>
+  </div>
+</footer>
+
+</body>
+</html>

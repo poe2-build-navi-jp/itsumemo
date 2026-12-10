@@ -1,271 +1,493 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>イツメモ｜「最後にやった日」をかんたん記録するアプリ</title>
-<meta name="description" content="イツメモは、エアコンのフィルター掃除やコンタクトの交換など「あれ、最後いつやった？」をなくす記録アプリです。やったら1タップで記録、経過日数を大きく表示。無料で5項目まで、Proは買い切り¥300。iPhone・iPad対応。">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>イツメモ｜「最後にやった日」をかんたん記録するiPhoneアプリ</title>
+<meta name="description" content="シーツ交換、歯ブラシ、美容室、車のメンテナンス。毎日ではない用事の「最後にやった日」を1タップで記録して、何日たったかを大きく表示するiPhoneアプリです。ログイン不要・広告なし・5項目まで無料。">
+<meta name="apple-itunes-app" content="app-id=6829156247">
 <meta property="og:type" content="website">
-<meta property="og:title" content="イツメモ｜「最後にやった日」をかんたん記録するアプリ">
-<meta property="og:description" content="「あれ、最後いつやった？」をなくす。やったら1タップで記録、経過日数を大きく表示。無料で5項目まで、Proは買い切り¥300。">
-<meta property="og:image" content="assets/og-image.png">
+<meta property="og:site_name" content="イツメモ">
+<meta property="og:title" content="イツメモ｜「あれ、最後いつやった？」をなくす">
+<meta property="og:description" content="毎日ではない用事の「最後にやった日」だけを記録するiPhoneアプリ。ログイン不要・広告なし・5項目まで無料。">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
-<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://itsumemo.pages.dev/">
+<meta property="og:url" content="https://itsumemo.pages.dev/">
+<meta property="og:image" content="https://itsumemo.pages.dev/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#fbf8ef">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="assets/style.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
+  "@type": "MobileApplication",
   "name": "イツメモ",
+  "description": "毎日ではない生活の用事を「最後にやった日」だけで管理するiPhoneアプリ。",
+  "operatingSystem": "iOS 15.0以降",
   "applicationCategory": "LifestyleApplication",
-  "operatingSystem": "iOS 15.0+",
   "inLanguage": "ja",
-  "author": { "@type": "Organization", "name": "REKI KATO" },
-  "description": "掃除・交換・美容室・車のメンテナンスなど、毎日ではない生活の用事を「最後にやった日」だけで管理するアプリ。やったら1タップで記録、経過日数を大きく表示。",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "JPY",
-    "description": "無料で5項目まで。イツメモ Proは買い切り¥300で登録数無制限。"
-  }
+  "url": "https://itsumemo.pages.dev/",
+  "image": "https://itsumemo.pages.dev/og.png",
+  "downloadUrl": "https://apps.apple.com/jp/app/%E3%82%A4%E3%83%84%E3%83%A1%E3%83%A2/id6829156247",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
+  "author": { "@type": "Person", "name": "Reki Kato" }
 }
 </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "イツメモは無料で使えますか？",
-      "acceptedAnswer": { "@type": "Answer", "text": "はい、無料で5項目まで使えます。イツメモ Proは買い切り¥300で、登録数が無制限になります。月額料金や広告はありません。" }
-    },
-    {
-      "@type": "Question",
-      "name": "記録はどこに保存されますか？",
-      "acceptedAnswer": { "@type": "Answer", "text": "記録は端末内に保存され、ログインは不要です。デベロッパはこのアプリからデータを収集しません。" }
-    },
-    {
-      "@type": "Question",
-      "name": "最後にやった日が分からなくても使えますか？",
-      "acceptedAnswer": { "@type": "Answer", "text": "はい、「記録なし」で開始できます。次にやった日から記録が始まります。" }
-    },
-    {
-      "@type": "Question",
-      "name": "期限が近づいたら教えてくれますか？",
-      "acceptedAnswer": { "@type": "Answer", "text": "はい、期限日のローカル通知があります。目安の日数に応じて、経過日数が緑・黄・赤で自動判定されます。" }
-    },
-    {
-      "@type": "Question",
-      "name": "家族で分けて管理できますか？",
-      "acceptedAnswer": { "@type": "Answer", "text": "はい、テンプレート横の家族アイコンから家族別の項目を追加できます。家族名は自由に入力でき、記録・履歴・通知をそれぞれ管理できます。" }
-    },
-    {
-      "@type": "Question",
-      "name": "対応機種を教えてください。",
-      "acceptedAnswer": { "@type": "Answer", "text": "iPhone・iPadで、iOS 15.0以降が必要です。日本語のみのアプリです。" }
-    }
-  ]
-}
-</script>
+<script defer src="assets/main.js"></script>
 </head>
 <body>
 
+<!-- 画面のなかで使う小さなアイコン -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-bed" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19v-8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8M3 15h18M6 9V7.6A1.6 1.6 0 0 1 7.6 6h3.3a1.6 1.6 0 0 1 1.6 1.6V9"/></symbol>
+    <symbol id="i-brush" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="9.5" y="2.5" width="5" height="8" rx="2"/><path d="M12 10.5V21.5M14.5 4.5h3M14.5 6.5h3M14.5 8.5h3"/></symbol>
+    <symbol id="i-scissors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.8 20 18M8.5 16.2 20 6"/></symbol>
+    <symbol id="i-washer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2.5" width="16" height="19" rx="2.5"/><circle cx="12" cy="13.5" r="4.5"/><path d="M7.5 6h2"/></symbol>
+    <symbol id="i-pillow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8c0-1.5 1-2.5 2.5-2.5h11C19 5.5 20 6.5 20 8v8c0 1.5-1 2.5-2.5 2.5h-11C5 18.5 4 17.5 4 16z"/><path d="M8 9.5c1.3.8 6.7.8 8 0"/></symbol>
+    <symbol id="i-curtain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3.5h18M5 3.5c0 7 1.5 12 5 17H5zM19 3.5c0 7-1.5 12-5 17h5z"/></symbol>
+    <symbol id="i-razor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="5.5" rx="1.5"/><path d="M8 5.8h8M12 8.5v12.5"/></symbol>
+    <symbol id="i-nail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15.5h13.5a3 3 0 0 0 0-6H9"/><path d="M3 15.5 9 9.5M17 12.5h4"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="butt"><circle cx="12" cy="12" r="8.3" stroke-width="3.2" stroke-dasharray="3.3 3.22"/><circle cx="12" cy="12" r="6" stroke-width="1.9"/><circle cx="12" cy="12" r="2.2" stroke-width="1.9"/></symbol>
+  </defs>
+</svg>
+
 <header class="site-header">
-  <div class="header-inner">
-    <a class="brand" href="./">
-      <img src="assets/logo.svg" alt="イツメモのロゴ" width="36" height="36">
-      イツメモ
-    </a>
-    <a class="header-cta" href="https://apps.apple.com/jp/app/id6829156247">App Storeで入手</a>
+  <div class="wrap header-inner">
+    <a class="brand" href="./"><img src="assets/icon.svg" alt="" width="34" height="34">イツメモ</a>
+    <nav class="nav" aria-label="サイト内">
+      <a href="guide.html">使い方</a>
+      <a href="support.html">よくある質問</a>
+      <a class="nav-dl" href="https://apps.apple.com/jp/app/%E3%82%A4%E3%83%84%E3%83%A1%E3%83%A2/id6829156247">ダウンロード</a>
+    </nav>
   </div>
 </header>
 
 <main>
 
-  <!-- ヒーロー：答えを先頭に -->
-  <section class="hero">
-    <div class="container">
-      <h1>「あれ、最後いつやった？」をなくす。<br>最後にやった日を、かんたん記録。</h1>
-      <p class="lead">イツメモは、エアコンのフィルター掃除、コンタクトの交換、シーツの洗濯など、毎日ではない生活の用事を「最後にやった日」だけで管理するアプリです。</p>
-      <a class="store-btn" href="https://apps.apple.com/jp/app/id6829156247">
-        <small>Download on the</small>
-        App Store
-      </a>
-      <p class="note">無料で5項目まで · iPhone・iPad対応 · ログイン不要</p>
-
-      <div class="app-mock" aria-label="アプリの画面イメージ">
-        <div class="mock-card">
-          <span class="mock-icon" aria-hidden="true">🧺</span>
-          <div class="mock-body">
-            <div class="mock-name">シーツの洗濯</div>
-            <div class="mock-guide">目安 20日</div>
-          </div>
-          <div class="mock-days warn">16<small> 日前</small></div>
-          <span class="mock-done">今日やった</span>
-        </div>
-        <div class="mock-card">
-          <span class="mock-icon" aria-hidden="true">🛋️</span>
-          <div class="mock-body">
-            <div class="mock-name">ソファの掃除</div>
-            <div class="mock-guide">目安 25日</div>
-          </div>
-          <div class="mock-days ok">6<small> 日前</small></div>
-          <span class="mock-done">今日やった</span>
-        </div>
+<!-- ヒーロー -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="kicker"><span>iPhoneアプリ</span><span>5項目まで無料</span></p>
+      <h1><span class="ib">「あれ、</span><span class="ib">最後いつやった？」</span><span class="h1-sub">を、なくす。</span></h1>
+      <p class="lead">シーツ交換、歯ブラシ、美容室、車のメンテナンス。毎日ではない用事は、前回がいつだったかをすぐ忘れてしまいます。イツメモは<span class="mark">「最後にやった日」だけ</span>を記録して、そこから何日たったかを大きく見せてくれるアプリです。</p>
+      <div class="cta-row" id="hero-cta">
+        <a class="btn btn-store" href="https://apps.apple.com/jp/app/%E3%82%A4%E3%83%84%E3%83%A1%E3%83%A2/id6829156247">
+          <img class="store-mark" src="assets/icon.svg" alt="" width="34" height="34">
+          <span class="store-text"><small>App Storeで</small><b>無料ダウンロード</b></span>
+        </a>
+        <a class="btn btn-line" href="#how">使い方を見る</a>
       </div>
-    </div>
-  </section>
-
-  <!-- 使い方 -->
-  <section id="howto">
-    <div class="container">
-      <h2>使い方は3ステップ</h2>
-      <p class="section-lead">むずかしい設定はいりません。1分で始められます。</p>
-      <ol class="steps">
-        <li>
-          <h3>項目を作る</h3>
-          <p>生活テンプレートから選ぶか、「自分で作る」で好きな用事と目安の日数を登録します。最後の日がわからなくても「記録なし」で開始できます。</p>
-        </li>
-        <li>
-          <h3>やった日を記録する</h3>
-          <p>やったら「今日やった」を1タップ。それだけで記録は完了です。</p>
-        </li>
-        <li>
-          <h3>経過日数が見える</h3>
-          <p>最後にやった日から何日たったかが大きく表示されます。目安に応じて緑・黄・赤で自動判定されるので、やるべき時がひと目で分かります。</p>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- できること -->
-  <section id="features" class="alt">
-    <div class="container">
-      <h2>イツメモでできること</h2>
-      <p class="section-lead">「最後にやった日」だけにしぼった、シンプルな記録アプリです。</p>
-      <ul class="features">
-        <li>
-          <h3>👆 やったら1タップで記録</h3>
-          <p>「今日やった」をタップするだけ。日付の入力は不要です。</p>
-        </li>
-        <li>
-          <h3>🔢 経過日数を大きく表示</h3>
-          <p>最後にやった日から何日たったかが、一覧で大きく見えます。</p>
-        </li>
-        <li>
-          <h3>🟢🟡🔴 目安で色が変わる</h3>
-          <p>目安の日数に応じて、緑・黄・赤で自動判定。やるべき時がひと目で分かります。</p>
-        </li>
-        <li>
-          <h3>📋 豊富な生活テンプレート</h3>
-          <p>掃除・交換・美容室・車のメンテナンスなど、よくある用事がテンプレートになっています。</p>
-        </li>
-        <li>
-          <h3>✏️ 「自分で作る」で自由に登録</h3>
-          <p>好きな用事と目安の日数を、自分で決めて登録できます。登録後に目安の日数を変更することもできます。</p>
-        </li>
-        <li>
-          <h3>🔔 期限日のローカル通知</h3>
-          <p>目安の日数が近づいたら、期限日の通知でお知らせします。</p>
-        </li>
-        <li>
-          <h3>👨‍👩‍👧 家族別に管理できる</h3>
-          <p>家族別の項目を追加でき、家族名は自由に入力できます。記録・履歴・通知をそれぞれ管理できます。</p>
-        </li>
-        <li>
-          <h3>🔒 ログイン不要・記録は端末内保存</h3>
-          <p>アカウント登録はいりません。データの収集もありません。</p>
-        </li>
+      <ul class="spec">
+        <li>iPhone・iPad対応（iOS 15以降）</li>
+        <li>ログイン不要</li>
+        <li>広告なし</li>
       </ul>
     </div>
-  </section>
 
-  <!-- 料金 -->
-  <section id="price">
-    <div class="container">
-      <h2>料金</h2>
-      <p class="section-lead">月額料金や広告はありません。</p>
-      <div class="price-table">
-        <div class="price-card">
-          <h3>無料版</h3>
-          <p class="price">¥0</p>
-          <ul>
-            <li>5項目まで登録できる</li>
-            <li>すべての基本機能が使える</li>
+    <div class="hero-phone">
+      <div class="phone" role="group" aria-label="イツメモのホーム画面の再現。「今日やった」ボタンを押せます。">
+        <div class="phone-screen">
+          <div class="ph-status" aria-hidden="true"><span>9:41</span><span class="ph-island"></span><span class="ph-batt"><i></i></span></div>
+          <div class="ph-head" aria-hidden="true"><img src="assets/icon.svg" alt=""><b>イツメモ</b><span class="ph-plus">＋</span></div>
+          <p class="ph-title" aria-hidden="true">最後いつやった？</p>
+          <ul class="ph-list" id="demo-list">
+            <li class="ph-card" data-name="シーツ交換" data-target="14" data-elapsed="9">
+              <span class="ph-ico" style="color:#3c78c3"><svg><use href="#i-bed"/></svg></span>
+              <span class="ph-main"><b>シーツ交換</b><small>目安14日</small></span>
+              <span class="ph-days"><em>9</em>日前</span>
+              <button class="ph-done" type="button">今日やった</button>
+            </li>
+            <li class="ph-card" data-name="歯ブラシ交換" data-target="90" data-elapsed="82">
+              <span class="ph-ico" style="color:#2a8bd8"><svg><use href="#i-brush"/></svg></span>
+              <span class="ph-main"><b>歯ブラシ交換</b><small>目安90日</small></span>
+              <span class="ph-days"><em>82</em>日前</span>
+              <button class="ph-done" type="button">今日やった</button>
+            </li>
+            <li class="ph-card" data-name="美容室" data-target="45" data-elapsed="58">
+              <span class="ph-ico" style="color:#cc4646"><svg><use href="#i-scissors"/></svg></span>
+              <span class="ph-main"><b>美容室</b><small>目安45日</small></span>
+              <span class="ph-days"><em>58</em>日前</span>
+              <button class="ph-done" type="button">今日やった</button>
+            </li>
+            <li class="ph-card" data-name="洗濯槽掃除" data-target="30" data-elapsed="">
+              <span class="ph-ico" style="color:#5d7c92"><svg><use href="#i-washer"/></svg></span>
+              <span class="ph-main"><b>洗濯槽掃除</b><small>目安30日</small></span>
+              <span class="ph-days"><em>―</em>記録なし</span>
+              <button class="ph-done" type="button">今日やった</button>
+            </li>
           </ul>
-        </div>
-        <div class="price-card pro">
-          <h3>イツメモ Pro</h3>
-          <p class="price">¥300 <small>買い切り</small></p>
-          <ul>
-            <li>登録数が無制限になる</li>
-            <li>一度だけの支払い</li>
-            <li>月額料金なし</li>
-          </ul>
+          <div class="ph-tabs" aria-hidden="true">
+            <span class="on"><svg><use href="#i-home"/></svg>ホーム</span>
+            <span><svg><use href="#i-clock"/></svg>履歴</span>
+            <span><svg><use href="#i-gear"/></svg>設定</span>
+          </div>
         </div>
       </div>
-      <p class="price-note">Proはアプリ内購入です。App Storeで購入できます。</p>
+      <p class="phone-caption"><span class="arrow">↑</span>さわれます。「今日やった」を押してみてください。</p>
+      <button class="reset-link" type="button" id="demo-reset">最初の状態にもどす</button>
+      <p class="sr-only" aria-live="polite" id="demo-live"></p>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- よくある質問 -->
-  <section id="faq" class="alt">
-    <div class="container">
-      <h2>よくある質問</h2>
-      <div class="faq">
-        <details>
-          <summary>イツメモは無料で使えますか？</summary>
-          <p>はい、無料で5項目まで使えます。イツメモ Proは買い切り¥300で、登録数が無制限になります。月額料金や広告はありません。</p>
-        </details>
-        <details>
-          <summary>記録はどこに保存されますか？</summary>
-          <p>記録は端末内に保存され、ログインは不要です。デベロッパはこのアプリからデータを収集しません。</p>
-        </details>
-        <details>
-          <summary>最後にやった日が分からなくても使えますか？</summary>
-          <p>はい、「記録なし」で開始できます。次にやった日から記録が始まります。</p>
-        </details>
-        <details>
-          <summary>期限が近づいたら教えてくれますか？</summary>
-          <p>はい、期限日のローカル通知があります。目安の日数に応じて、経過日数が緑・黄・赤で自動判定されます。</p>
-        </details>
-        <details>
-          <summary>家族で分けて管理できますか？</summary>
-          <p>はい、テンプレート横の家族アイコンから家族別の項目を追加できます。家族名は自由に入力でき、記録・履歴・通知をそれぞれ管理できます。</p>
-        </details>
-        <details>
-          <summary>対応機種を教えてください。</summary>
-          <p>iPhone・iPadで、iOS 15.0以降が必要です。日本語のみのアプリです。</p>
-        </details>
+<!-- こんなこと、ありませんか -->
+<section class="section" aria-labelledby="h-scenes">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="h-scenes">こんなこと、ありませんか。</h2>
+    </div>
+    <div class="notes">
+      <div class="note"><q>歯ブラシ、いつから使ってるっけ。</q><p>毛先が広がってきて、ようやく気づく。</p></div>
+      <div class="note"><q>前に美容室に行ったの、いつだった？</q><p>予約の電話をしながら、カレンダーをさかのぼる。</p></div>
+      <div class="note"><q>シーツ、先週替えた…よね？</q><p>先週だったか、先々週だったか。自信がない。</p></div>
+      <div class="note"><q>洗濯槽の掃除、最後にしたのいつ？</q><p>思い出せない。たぶん、けっこう前。</p></div>
+    </div>
+    <p class="after-notes">カレンダーに書くほどでもない。でも、忘れると地味に困る。<br><strong>イツメモは、そういう用事のための記録帳です。</strong></p>
+  </div>
+</section>
+
+<!-- 使い方 -->
+<section class="section band" id="how" aria-labelledby="h-how">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">使い方</span>
+      <h2 id="h-how">やることは、3つだけ。</h2>
+    </div>
+    <ol class="steps">
+      <li class="step">
+        <div class="step-visual" aria-hidden="true">
+          <div class="mini-list">
+            <div class="mini-search">掃除、交換、健康…</div>
+            <div class="mini-row"><span>歯ブラシ交換<small>身だしなみ・目安90日</small></span><span class="mini-add">＋</span></div>
+            <div class="mini-row is-picked"><span>シーツ交換<small>洗濯・寝具・目安14日</small></span><span class="mini-add">＋</span></div>
+            <div class="mini-row"><span>洗濯槽掃除<small>掃除・目安30日</small></span><span class="mini-add">＋</span></div>
+          </div>
+        </div>
+        <div>
+          <h3>用事をえらぶ</h3>
+          <p>右上の<span class="ui">＋</span>から、記録したい用事をえらびます。テンプレートには目安の日数も入っています。リストにない用事は「自分で作る」で。</p>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step-visual" aria-hidden="true">
+          <div class="mini-date">
+            <div class="label">最後にやった日</div>
+            <div class="date">11/28<small>金</small></div>
+            <div class="mini-cal">
+              <span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span class="sel">28</span><span>29</span>
+            </div>
+            <div class="mini-or">わからなければ <b>記録なし</b> でOK</div>
+          </div>
+        </div>
+        <div>
+          <h3>最後にやった日を入れる</h3>
+          <p>前回の日付をえらびます。思い出せなくても大丈夫。「記録なし」のまま始めて、次にやった日から数えられます。</p>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step-visual" aria-hidden="true">
+          <div class="tap-demo">
+            <div class="tap-count"><span class="from">82</span><span class="to">0</span><small>日前</small></div>
+            <span class="tap-btn">今日やった</span>
+          </div>
+        </div>
+        <div>
+          <h3>やったら、1タップ</h3>
+          <p>用事を済ませたら<span class="ui">今日やった</span>を押すだけ。日数が0に戻って、また数えはじめます。</p>
+        </div>
+      </li>
+    </ol>
+    <div class="steps-foot">
+      <p>あとは、ときどきホーム画面の数字を見るだけです。</p>
+      <a href="guide.html">くわしい使い方 →</a>
+    </div>
+  </div>
+</section>
+
+<!-- 色でわかる -->
+<section class="section" aria-labelledby="h-color">
+  <div class="wrap meter-grid">
+    <div class="meter-copy">
+      <div class="section-head" style="margin-bottom:20px">
+        <span class="eyebrow">ひと目でわかる</span>
+        <h2 id="h-color">数字と色で、<br>替えどきがわかる。</h2>
+      </div>
+      <p>大きな数字は、最後にやってから何日たったか。カードの色は、目安の日数とくらべた今の状態です。</p>
+      <ul class="legend">
+        <li class="g"><i></i><div><b>緑</b><span>まだ余裕があります。</span></div></li>
+        <li class="y"><i></i><div><b>黄</b><span>目安の日が近づいています。</span></div></li>
+        <li class="r"><i></i><div><b>赤</b><span>目安を過ぎています。</span></div></li>
+      </ul>
+    </div>
+    <div class="meter-box">
+      <div class="ph-card is-green" id="meter-card">
+        <span class="ph-ico" style="color:#2a8bd8"><svg aria-hidden="true"><use href="#i-brush"/></svg></span>
+        <span class="ph-main"><b>歯ブラシ交換</b><small>目安90日</small></span>
+        <span class="ph-days"><em id="meter-num">40</em>日前</span>
+        <span class="ph-done" aria-hidden="true">今日やった</span>
+      </div>
+      <label class="meter-label" for="meter-range">スライダーで日にちを進めてみてください</label>
+      <input class="meter-range" id="meter-range" type="range" min="0" max="120" value="40" aria-describedby="meter-msg">
+      <div class="meter-scale" aria-hidden="true"><span style="left:0">0日</span><span class="goal" style="left:75%">目安 90日</span><span style="left:100%">120日</span></div>
+      <p class="meter-msg g" id="meter-msg" aria-live="polite">まだ大丈夫。</p>
+      <p class="demo-note">※ サイト上の再現です。色が切り替わるタイミングは、実際のアプリと少し違うことがあります。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 機能 -->
+<section class="section band" aria-labelledby="h-features">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">できること</span>
+      <h2 id="h-features">続けやすいように、<br>余計なことはしていません。</h2>
+    </div>
+
+    <div class="features">
+      <div class="feature">
+        <div>
+          <h3>よくある用事は、<br>えらぶだけ。</h3>
+          <p>身だしなみ、洗濯・寝具、掃除など、暮らしの用事をテンプレートで用意しています。目安の日数も最初から入っているので、名前を考える必要も、日数を調べる必要もありません。</p>
+          <p class="small">キーワードで探すこともできます。</p>
+        </div>
+        <div class="feature-visual" aria-hidden="true">
+          <div class="tpl">
+            <div class="tpl-title">何を記録しますか？</div>
+            <div class="mini-search">掃除、交換、健康…</div>
+            <div class="tpl-tabs"><span class="on">すべて</span><span>身だしなみ</span><span>洗濯・寝具</span><span>掃除</span></div>
+            <ul class="tpl-list">
+              <li><span class="dot" style="background:#e3f0fb;color:#2a8bd8"><svg><use href="#i-brush"/></svg></span><span><b>歯ブラシ交換</b><small>身だしなみ・目安90日</small></span><span class="mini-add">＋</span></li>
+              <li><span class="dot" style="background:#fbe5e5;color:#cc4646"><svg><use href="#i-scissors"/></svg></span><span><b>美容室</b><small>身だしなみ・目安45日</small></span><span class="mini-add">＋</span></li>
+              <li><span class="dot" style="background:#f4ebe4;color:#8d6e63"><svg><use href="#i-razor"/></svg></span><span><b>カミソリ刃交換</b><small>身だしなみ・目安14日</small></span><span class="mini-add">＋</span></li>
+              <li><span class="dot" style="background:#e3eefb;color:#3c78c3"><svg><use href="#i-bed"/></svg></span><span><b>シーツ交換</b><small>洗濯・寝具・目安14日</small></span><span class="mini-add">＋</span></li>
+              <li><span class="dot" style="background:#eef1f8;color:#5d6f9a"><svg><use href="#i-pillow"/></svg></span><span><b>枕カバー交換</b><small>洗濯・寝具・目安7日</small></span><span class="mini-add">＋</span></li>
+              <li><span class="dot" style="background:#fdf0dc;color:#d48a12"><svg><use href="#i-curtain"/></svg></span><span><b>カーテンを洗う</b><small>洗濯・寝具・目安180日</small></span><span class="mini-add">＋</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div>
+          <h3>リストにない用事も、<br>自分で作れる。</h3>
+          <p>「自分で作る」から、好きな名前と目安の日数で登録できます。家ごと、人ごとに「ちょうどいい間隔」はちがうので、自分のペースに合わせてください。</p>
+          <div class="idea-chips" aria-label="登録の例">
+            <span>エアコンのフィルター掃除</span><span>車のオイル交換</span><span>コンタクトケース交換</span><span>浄水器のカートリッジ</span><span>観葉植物の植え替え</span><span>実家に電話</span>
+          </div>
+        </div>
+        <div class="feature-visual" aria-hidden="true">
+          <div class="custom">
+            <div class="custom-form">
+              <div class="tpl-title" style="margin-bottom:4px">自分で作る</div>
+              <div class="field"><span>名前</span><b class="typing">メダカの水換え</b></div>
+              <div class="field"><span>目安</span><b>14日</b></div>
+              <div class="field"><span>家族名</span><b style="color:#9a9d98;font-weight:500">なし（任意）</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div>
+          <h3>家族の分も、<br>ひとつのアプリで。</h3>
+          <p>テンプレートの横にある家族アイコンから、家族別の項目を追加できます。家族名は自由に入力できるので、「ママ」でも「ゆい」でも、うちの犬の名前でも。記録・履歴・通知は、それぞれ別に管理されます。</p>
+          <p class="small">「自分で作る」で登録する項目にも、家族名を付けられます（任意）。</p>
+        </div>
+        <div class="feature-visual" aria-hidden="true">
+          <div class="family">
+            <div class="ph-card is-green">
+              <span class="ph-ico" style="color:#2a8bd8"><svg><use href="#i-brush"/></svg></span>
+              <span class="ph-main"><b>歯ブラシ交換<span class="who w1">ママ</span></b><small>目安90日</small></span>
+              <span class="ph-days"><em>31</em>日前</span>
+              <span class="ph-done">今日やった</span>
+            </div>
+            <div class="ph-card is-yellow">
+              <span class="ph-ico" style="color:#2a8bd8"><svg><use href="#i-brush"/></svg></span>
+              <span class="ph-main"><b>歯ブラシ交換<span class="who w2">ゆい</span></b><small>目安90日</small></span>
+              <span class="ph-days"><em>76</em>日前</span>
+              <span class="ph-done">今日やった</span>
+            </div>
+            <div class="ph-card is-green">
+              <span class="ph-ico" style="color:#8d6e63"><svg><use href="#i-nail"/></svg></span>
+              <span class="ph-main"><b>爪切り<span class="who w3">こむぎ</span></b><small>目安14日</small></span>
+              <span class="ph-days"><em>5</em>日前</span>
+              <span class="ph-done">今日やった</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div>
+          <h3>目安の日が来たら、<br>iPhoneがお知らせ。</h3>
+          <p>期限日になると、ローカル通知でお知らせします。アプリを開いていなくても、思い出すきっかけになります。</p>
+          <p class="small">通知はiPhoneの「設定」から、いつでもオン・オフできます。</p>
+        </div>
+        <div class="feature-visual" aria-hidden="true">
+          <div class="lock">
+            <div class="lock-time">8:00</div>
+            <div class="lock-date" data-today>12月9日 水曜日</div>
+            <div class="push">
+              <img src="assets/icon.svg" alt="">
+              <div>
+                <div class="push-top"><span>イツメモ</span><span>今</span></div>
+                <b>シーツ交換</b>
+                今日が期限日です。
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
-  </section>
 
-  <!-- ダウンロードCTA -->
-  <section class="cta">
-    <div class="container">
-      <h2>まずは無料で始めてみてください</h2>
-      <p class="note">5項目まで無料。気に入ったらPro（買い切り¥300）で無制限に。</p>
-      <a class="store-btn" href="https://apps.apple.com/jp/app/id6829156247">
-        <small>Download on the</small>
-        App Store
-      </a>
+    <ul class="perks">
+      <li><b>最後の日がわからなくても始められる</b><span>「記録なし」で登録しておけば、次に「今日やった」を押した日から数えはじめます。</span></li>
+      <li><b>目安の日数は、あとから変えられる</b><span>使ってみて「もう少し短くていいな」と思ったら、登録したまま調整できます。</span></li>
+      <li><b>ログインも、アカウント作成もいらない</b><span>入れたらすぐ使えます。メールアドレスの入力もありません。</span></li>
+      <li><b>iPhoneでも、iPadでも</b><span>iOS 15・iPadOS 15以降に対応しています。</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 料金 -->
+<section class="section price" id="price" aria-labelledby="h-price">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" style="color:var(--green-deep)">料金</span>
+      <h2 id="h-price">5つまでは無料。<br>足りなくなったら、300円で無制限に。</h2>
     </div>
-  </section>
+    <div class="price-grid">
+      <div class="tag">
+        <div class="tag-name">無料版</div>
+        <div class="tag-price">0<small>円</small></div>
+        <div class="tag-sub">ダウンロードしてすぐ使えます</div>
+        <ul>
+          <li>登録できる項目は5つまで</li>
+          <li>広告なし</li>
+          <li>ログイン不要</li>
+        </ul>
+      </div>
+      <div class="tag pro">
+        <div class="tag-name">イツメモ Pro</div>
+        <div class="tag-price">300<small>円</small></div>
+        <div class="tag-sub">一度だけの買い切り</div>
+        <ul>
+          <li>登録できる項目が無制限</li>
+          <li>毎月の支払いはありません</li>
+          <li>機種変更後も「購入を復元」で戻せます</li>
+        </ul>
+      </div>
+    </div>
+    <p class="price-foot">月額料金も、広告もありません。<small>価格はApp Storeの表示が優先されます。購入の復元には、購入時と同じApple Accountが必要です。</small></p>
+  </div>
+</section>
+
+<!-- プライバシー -->
+<section class="section" aria-labelledby="h-privacy">
+  <div class="wrap privacy-grid">
+    <div>
+      <div class="section-head" style="margin-bottom:22px">
+        <span class="eyebrow">記録の保存先</span>
+        <h2 id="h-privacy">記録は、<br>あなたのiPhoneの中だけに。</h2>
+      </div>
+      <p>登録した項目も、やった日も、履歴も、すべて端末の中に保存されます。開発者のサーバーに送られることはありません。広告や利用状況の解析も入れていません。</p>
+      <p class="caution">そのぶん、アプリ独自のクラウド同期はありません。アプリを削除すると記録が消えることがあるので、ご注意ください。</p>
+      <p style="margin-top:18px"><a href="privacy.html">プライバシーポリシーを読む →</a></p>
+    </div>
+    <div class="receipt" role="group" aria-label="イツメモが集めるデータの一覧">
+      <div class="receipt-head"><b>イツメモ</b><small>集めるデータの明細</small></div>
+      <dl>
+        <div><dt>名前・メールアドレス</dt><span class="dots"></span><dd>なし</dd></div>
+        <div><dt>ログイン</dt><span class="dots"></span><dd>不要</dd></div>
+        <div><dt>広告</dt><span class="dots"></span><dd>なし</dd></div>
+        <div><dt>利用状況の解析</dt><span class="dots"></span><dd>なし</dd></div>
+        <div><dt>記録の保存先</dt><span class="dots"></span><dd>この端末</dd></div>
+      </dl>
+      <div class="receipt-total"><span>集めるデータ</span><span>0 件</span></div>
+      <div class="receipt-foot">App Storeの表示：「データの収集なし」</div>
+    </div>
+  </div>
+</section>
+
+<!-- よくある質問 -->
+<section class="section-tight" aria-labelledby="h-faq">
+  <div class="narrow">
+    <div class="section-head">
+      <h2 id="h-faq">よくある質問</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>無料でどこまで使えますか？</summary>
+        <div class="answer"><p>無料版では、項目を5つまで登録できます。6つ以上登録したくなったら、イツメモ Pro（300円・買い切り）で登録数が無制限になります。月額料金はかかりません。</p></div>
+      </details>
+      <details>
+        <summary>機種変更したら、記録は引き継げますか？</summary>
+        <div class="answer"><p>記録は端末の中に保存していて、アプリ独自のクラウド同期はありません。iPhoneのバックアップに含まれるかどうかは、iOSやAppleの設定によります。Proは新しい端末でも「購入を復元」で戻せます。</p></div>
+      </details>
+      <details>
+        <summary>最後にやった日を覚えていません。</summary>
+        <div class="answer"><p>「記録なし」のまま登録できます。次にやったときに「今日やった」を押せば、その日から数えはじめます。</p></div>
+      </details>
+      <details>
+        <summary>通知が届きません。</summary>
+        <div class="answer"><p>iPhoneの「設定」→「通知」→「イツメモ」で、通知が許可されているか確認してください。集中モードなどで表示が止められている場合もあります。</p></div>
+      </details>
+      <details>
+        <summary>iPadでも使えますか？</summary>
+        <div class="answer"><p>使えます。iPadOS 15以降に対応しています。</p></div>
+      </details>
+    </div>
+    <p class="more-link"><a href="support.html">そのほかの質問・お問い合わせ →</a></p>
+  </div>
+</section>
+
+<!-- 最後のダウンロード -->
+<section class="final band" id="final-cta" aria-labelledby="h-final">
+  <div class="wrap">
+    <img class="final-icon" src="assets/icon.svg" alt="イツメモのアイコン" width="104" height="104">
+    <h2 id="h-final"><span class="ib">次に「あれ、</span><span class="ib">いつだっけ」と</span><span class="ib">思ったら、</span><br><span class="ib">それが始めどきです。</span></h2>
+    <p>まずはひとつ、思い出せなかった用事から登録してみてください。</p>
+    <a class="btn btn-store" href="https://apps.apple.com/jp/app/%E3%82%A4%E3%83%84%E3%83%A1%E3%83%A2/id6829156247">
+      <img class="store-mark" src="assets/icon.svg" alt="" width="34" height="34">
+      <span class="store-text"><small>App Storeで</small><b>無料ダウンロード</b></span>
+    </a>
+    <ul class="spec">
+      <li>無料（アプリ内課金あり）</li>
+      <li>iOS 15以降</li>
+      <li>日本語</li>
+    </ul>
+  </div>
+</section>
 
 </main>
 
+<a class="sticky-cta" id="sticky-cta" href="https://apps.apple.com/jp/app/%E3%82%A4%E3%83%84%E3%83%A1%E3%83%A2/id6829156247" aria-hidden="true" tabindex="-1">
+  <img src="assets/icon.svg" alt="">
+  <span><b>イツメモ</b>最後にやった日を、かんたん記録</span>
+  <span class="go">入手</span>
+</a>
+
 <footer class="site-footer">
-  <div class="footer-inner">
-    <nav aria-label="フッター">
-      <a href="https://apps.apple.com/jp/app/id6829156247">App Storeでダウンロード</a>
-      <a href="privacy.html">プライバシーポリシー</a>
-    </nav>
-    <p>イツメモ — 「最後にやった日」を、かんたん記録</p>
-    <p>運営：オカピ研究所</p>
-    <p>© 2026 Reki Kato</p>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand"><img src="assets/icon.svg" alt="" width="40" height="40"><div>イツメモ<small>「最後にやった日」を記録するiPhoneアプリ</small></div></div>
+      <ul class="footer-nav">
+        <li><a href="guide.html">使い方</a></li>
+        <li><a href="support.html">よくある質問</a></li>
+        <li><a href="support.html#contact">お問い合わせ</a></li>
+        <li><a href="privacy.html">プライバシーポリシー</a></li>
+        <li><a href="https://apps.apple.com/jp/app/%E3%82%A4%E3%83%84%E3%83%A1%E3%83%A2/id6829156247">App Store</a></li>
+      </ul>
+    </div>
+    <p class="copyright">サイト運営：オカピ研究所　／　アプリ開発：Reki Kato<br>© 2026 Reki Kato</p>
   </div>
 </footer>
 
