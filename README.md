@@ -38,14 +38,6 @@ node tools/build-images.cjs   # Playwright（Chromium）が必要
 
 ## 公開するとき
 
-どのリンクも相対パスなので、ルートでもサブディレクトリでも動きます（`404.html` のトップへのリンクだけは `/` です）。
+公開URLは https://itsumemo.pages.dev/ の想定です（Cloudflare Pages のプロジェクト名 `itsumemo`）。各ページの `canonical`・`og:url`・`og:image`、`sitemap.xml`、`robots.txt` の `Sitemap:` 行はこのURLで書いています。別のURLで公開するときは、この4か所の `itsumemo.pages.dev` を置き換えてください。
 
-公開URLが決まったら、各ページの `<head>` に次を足すと、SNSで共有したときに画像が出ます（URLは実際のものに置き換え）。
-
-```html
-<link rel="canonical" href="https://example.com/">
-<meta property="og:url" content="https://example.com/">
-<meta property="og:image" content="https://example.com/og.png">
-```
-
-あわせて `sitemap.xml` を作り、`robots.txt` に `Sitemap:` 行を足してください。
+ページ間のリンクは相対パスです（`404.html` のトップへのリンクだけは `/` です）。
