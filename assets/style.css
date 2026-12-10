@@ -648,3 +648,51 @@ button { font: inherit; color: inherit; }
   .mi { padding: 18px 16px; }
   .mi-days small { display: table; margin: 4px 0 0; }
 }
+
+/* 読みもの（記事） */
+.page-head h1 .h1-sub { display: block; font-size: .52em; font-weight: 700; color: var(--ink-2); margin-top: 10px; }
+.page-head .kiji-meta { display: flex; flex-wrap: wrap; gap: 2px 18px; font-size: 13px; color: var(--muted); margin-top: 20px; }
+.page-head .kiji-pr { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+.doc .answer { background: #fff; border: 2px solid var(--green); border-radius: 18px; padding: 22px 24px 18px; }
+.doc .answer h2 { font-size: 19px; display: block; margin-bottom: 10px; }
+.answer-label { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: .12em; color: #fff; background: var(--green); border-radius: 999px; padding: 1px 12px; margin-bottom: 10px; }
+.doc .answer ul.dots { margin: 0; }
+.doc .answer li { color: var(--ink); }
+.doc .answer + p { margin-top: 18px; }
+.cmp-wrap { margin: 16px 0; border: 1px solid var(--line); border-radius: 14px; background: #fff; overflow: hidden; }
+.cmp { width: 100%; border-collapse: collapse; font-size: 14px; }
+.cmp th, .cmp td { padding: 11px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid #efebe0; line-height: 1.65; }
+.cmp thead th { background: var(--paper-2); font-size: 13px; color: var(--ink-2); font-weight: 700; }
+.cmp tbody th { color: var(--ink); font-weight: 800; width: 9em; }
+.cmp tbody th span { display: inline-block; }
+.cmp td { color: var(--ink-2); }
+.cmp td.num { font-family: var(--num); font-weight: 700; color: var(--ink); white-space: nowrap; }
+.cmp tbody tr:last-child > * { border-bottom: 0; }
+.doc h3.faq-q { font-size: 16.5px; margin: 26px 0 6px; }
+.doc h3.faq-q::before { content: "Q."; color: var(--green); font-family: var(--num); margin-right: .4em; }
+.doc .src-list li { font-size: 14px; }
+.doc .src-note { font-size: 13.5px; color: var(--muted); }
+.doc .mi-more { font-size: 14.5px; font-weight: 700; }
+.doc .mi-more a::before { content: "→ "; }
+.related { list-style: none; display: grid; gap: 10px; margin: 14px 0 0; }
+.related a { display: block; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; text-decoration: none; color: var(--ink); font-weight: 700; line-height: 1.6; }
+.related a small { display: block; font-weight: 500; color: var(--muted); font-size: 13px; margin-top: 2px; }
+.related a:hover { border-color: var(--green); }
+.kiji-index { padding-bottom: 96px; }
+.kiji-index .related { gap: 14px; max-width: 760px; }
+.kiji-index .related a { padding: 20px 22px; font-size: 18px; }
+.kiji-index .related a small { font-size: 14px; margin-top: 6px; }
+.kiji-index .related time { display: block; font-size: 12.5px; font-weight: 500; color: var(--muted); margin-top: 8px; }
+@media (max-width: 560px) {
+  /* スマホでは表を1行ずつのカードにする */
+  .cmp thead { display: none; }
+  .cmp, .cmp tbody, .cmp tr, .cmp th, .cmp td { display: block; }
+  .cmp tr { padding: 12px 16px; border-bottom: 1px solid #efebe0; }
+  .cmp tbody tr:last-child { border-bottom: 0; }
+  .cmp th, .cmp td, .cmp tbody tr:last-child > * { padding: 0; border: 0; }
+  .cmp tbody th { width: auto; font-size: 15px; margin-bottom: 4px; }
+  .cmp td { font-size: 13.5px; }
+  .cmp td + td { margin-top: 4px; }
+  .cmp td[data-label]::before { content: attr(data-label) "："; font-weight: 700; color: var(--ink); }
+  .doc .answer { padding: 18px 18px 14px; }
+}
